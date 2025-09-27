@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: akshatwqffdq
+  annotations:
+    github.com/project-slug: honeyakshat999/test-okkkk
+spec:
+  type: service
+  owner: user:guest
+  lifecycle: experimental
